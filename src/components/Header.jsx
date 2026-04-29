@@ -20,10 +20,10 @@ const Header = () => {
                                         <a class="nav-link active" aria-current="page" href="#">Destinations</a>
                                     </li>
                                     <li class="nav-item p-2">
-                                        <a class="nav-link" href="#">Hotels</a>
+                                        <a class="nav-link" href="/hotels">Hotels</a>
                                     </li>
                                     <li class="nav-item p-2">
-                                        <a class="nav-link" href="#">Experineces</a>
+                                        <a class="nav-link" href="/experience">Experineces</a>
                                     </li>
                                    <li class="nav-item p-2">
                                         <a class="nav-link" href="#">MemberShip</a>
